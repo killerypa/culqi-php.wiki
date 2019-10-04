@@ -1,6 +1,6 @@
-##Instalación
+## Instalación
 
-###Via [Composer](https://getcomposer.org/download/)
+### Via [Composer](https://getcomposer.org/download/)
 
 > Dependencia
 
@@ -23,7 +23,7 @@
  require 'vendor/autoload.php';
 ```
 
-###Manualmente 
+### Manualmente 
 
 > Clonarse el repositorio o bajarse el código fuente
 
