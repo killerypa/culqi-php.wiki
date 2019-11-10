@@ -8,4 +8,4 @@ Bienvenido a la biblioteca PHP oficial de CULQI, realiza pagos simples en tu sit
 
 ## Temario
 
-1. [[Generar un token|CreateToken]]
+1. [[Generar un token|Create Token]]
